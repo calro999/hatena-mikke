@@ -232,10 +232,10 @@ class ArticleGenerator:
         token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
         if not token:
             return None
-        url = "https://models.inference.ai.azure.com/chat/completions"
+        url = "https://models.github.ai/inference/chat/completions"
         headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
         payload = {
-            "model": "gpt-4o-mini",
+            "model": "openai/gpt-4o-mini",
             "messages": [
                 {"role": "system", "content": "あなたはプロのホビーレビュー編集者です。---TITLE---, ---DESCRIPTION---, ---CONTENT---の区切りを守り日本語で出力してください。"},
                 {"role": "user", "content": prompt}
