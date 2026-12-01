@@ -1660,3 +1660,5 @@ yahoo_smart-park_mello-1
 gosunwood:10008549
 yahoo_tohoku-ace_z20251213910-1
 auc-modelbase-z:10012400
+yahoo_malomalo_20171020-08296
+festival-plaza:10068068
