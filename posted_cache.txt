@@ -1667,3 +1667,5 @@ aoi-depart:10466640
 yahoo_hobi-suto_4905330037107
 ralamo:10000360
 yahoo_goldendrop_4521121701585
+catwalks1:10550507
+yahoo_quality-shop_m-pokemon-card-31529
