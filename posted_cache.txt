@@ -1673,3 +1673,5 @@ yk-0610shop:10059664
 yahoo_kinpakuya_s-cr01
 shizuya:10006674
 yahoo_kidsroom_g73546
+auc-modelbase-z:10012707
+yahoo_digital-ringo_ringo10-102
