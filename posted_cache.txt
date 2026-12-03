@@ -1699,3 +1699,5 @@ drop-zakka:10030860
 yahoo_hayashisyojishop_p210163000963
 festival-plaza:10068035
 yahoo_yuyou_g250110s02
+arom-ams:10000142
+yahoo_toystadiumookawaya_4548626224661
