@@ -1695,3 +1695,5 @@ saitamatoy:10023346
 yahoo_tsfa-shop_sn5563061
 festival-plaza:10068418
 yahoo_goldendrop_4521121700021
+drop-zakka:10030860
+yahoo_hayashisyojishop_p210163000963
