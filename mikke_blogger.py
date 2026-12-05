@@ -404,6 +404,9 @@ def generate_room_comment_with_llm(item):
 
 
 def post_to_rakuten_room(item_code, comment):
+    # [コレ！停止 2026-12-05] 社長指示により自動コレ！のみ停止中（記事投稿など他の処理は継続）。再開時はこの3行を削除する
+    print("[ROOM] 自動コレ！停止中のため、コレ！のみスキップします")
+    return False
     room_session = os.environ.get("ROOM_SESSION_B64")
     hatena_session = os.environ.get("HATENA_SESSION_B64")
     

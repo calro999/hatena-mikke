@@ -1,10 +1,9 @@
 name: Hatena Blog Poster (Rakuten & Yahoo Hybrid)
 
 on:
-  # [停止 2026-12-05] 自動コレ！停止のため schedule を無効化（手動実行 workflow_dispatch は残す）
-#   schedule:
+  schedule:
     # 30分間隔（毎時15分・45分）で高頻度トリガー（1回2記事投稿のため、cronが一部スキップされても1日20〜30記事以上を確実に達成）
-#     - cron: '15,45 * * * *'
+    - cron: '15,45 * * * *'
   workflow_dispatch:
     inputs:
       search_keywords:
