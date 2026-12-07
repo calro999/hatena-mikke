@@ -1770,3 +1770,5 @@ yahoo_yoshimichistore_p21107357856b
 auc-fukumishouji:10028405
 yahoo_hobi-suto_4905330529015
 festival-plus:10073097
+yahoo_hankos_sanrio-kitty-c9
+auc-toysanta:10399253
