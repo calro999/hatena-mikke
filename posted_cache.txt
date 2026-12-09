@@ -1806,3 +1806,5 @@ yahoo_3branch_3bkob6500a01
 shoplistselect:10609531
 yahoo_yosikawa-zkshop_g-26oct0929
 united-shop01:10991828
+yahoo_goldendrop_4521121700694
+auc-yuyou:10220451
