@@ -1811,3 +1811,5 @@ auc-yuyou:10220451
 yahoo_shop7hokkaido_gtss3
 kishi-gum:10032789
 yahoo_tsfa-shop_sn5563365
+gosunwood:10008335
+yahoo_amyu-mustore_2008046
