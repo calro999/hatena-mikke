@@ -1803,3 +1803,4 @@ mirakikaku:10025809
 yahoo_likaman_954369-20
 shoplistselect:10609532
 yahoo_3branch_3bkob6500a01
+shoplistselect:10609531
