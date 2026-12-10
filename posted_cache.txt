@@ -1823,3 +1823,5 @@ saitamatoy:10023378
 yahoo_kokogoshop_p21026462aa88
 gosunwood:10008220
 yahoo_zebrand-shop_2buhlrwfgl
+book:22092762
+yahoo_yuyou_g25032zs01
