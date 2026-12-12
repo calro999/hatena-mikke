@@ -1863,3 +1863,5 @@ auc-toysanta:10399239
 yahoo_sime-fabric_63201642-63201645
 auc-toysanta:10399780
 yahoo_amyu-mustore_c2503053
+ryutatsu:10001915
+yahoo_town-town_mj-sushi3-001
