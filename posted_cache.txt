@@ -1867,3 +1867,5 @@ ryutatsu:10001915
 yahoo_town-town_mj-sushi3-001
 saitamatoy:10023376
 yahoo_asakusa-mach_4905330040114
+miraclim:10003444
+yahoo_amyu-mustore_c2611259
