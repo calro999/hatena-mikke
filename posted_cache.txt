@@ -1881,3 +1881,5 @@ ears:10003682
 yahoo_grengren_20171020-08296
 catwalks1:10547112
 yahoo_alicemall_9nrdv6491-00
+cinemacollection:10610532
+yahoo_ten-ten-store_cikw-cktpn-04
