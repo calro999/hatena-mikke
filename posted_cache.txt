@@ -1903,3 +1903,5 @@ auc-toysanta:10399786
 yahoo_goldendrop_4521121700878
 auc-modelbase-z:10002393
 yahoo_actionbag_snoopy0664
+wasshoi-mura:10025234
+yahoo_amyu-mustore_c2608216
