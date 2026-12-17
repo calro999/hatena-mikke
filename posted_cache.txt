@@ -1937,3 +1937,5 @@ skgroup:10009250
 yahoo_wrsmstore4_p21179723fc17
 auc-hanabiya-gekiyasu:10007397
 yahoo_lucky-happy_3793
+kanfudo:10000474
+yahoo_cinemacollection_tsf-ps-5547573-box
