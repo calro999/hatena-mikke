@@ -1939,3 +1939,5 @@ auc-hanabiya-gekiyasu:10007397
 yahoo_lucky-happy_3793
 kanfudo:10000474
 yahoo_cinemacollection_tsf-ps-5547573-box
+wasshoi-mura:10025203
+yahoo_smart-park_mello-13
