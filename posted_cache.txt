@@ -1935,3 +1935,5 @@ auc-yuyou:10222791
 yahoo_kinpakuya_s-pp01
 skgroup:10009250
 yahoo_wrsmstore4_p21179723fc17
+auc-hanabiya-gekiyasu:10007397
+yahoo_lucky-happy_3793
