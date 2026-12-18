@@ -1953,3 +1953,5 @@ ssstore:10000392
 yahoo_yousay-do_251023toku006
 jugem2020:10004191
 yahoo_tsfa-shop_sn5563263
+aihonya:10001547
+yahoo_htdd_pn050
