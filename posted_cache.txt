@@ -1949,3 +1949,5 @@ smltrading:10000992
 yahoo_toysanta_g-5lk0001a8d-006-59917
 catwalks1:10562578
 yahoo_stella-yunyuu-shop_sl-nc-nebg
+ssstore:10000392
+yahoo_yousay-do_251023toku006
