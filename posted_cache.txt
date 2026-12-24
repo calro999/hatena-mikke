@@ -2011,3 +2011,5 @@ auc-modelbase-z:10011155
 yahoo_perfectworld-tokyo_1749-279951
 festival-plaza:10068553
 yahoo_kinpakuya_s-hd01
+cinemacollection:10610535
+yahoo_fortuna-gemma_p21136852835a
