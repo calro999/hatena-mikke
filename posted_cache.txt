@@ -2016,3 +2016,5 @@ yahoo_fortuna-gemma_p21136852835a
 aromacoffee:10059442
 yahoo_cinemacollection_tsf-sn-5563069-box
 kanfudo:10000511
+yahoo_lead-netstore_052612s120cek18
+mirakikaku:10025743
