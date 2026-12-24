@@ -2014,3 +2014,5 @@ yahoo_kinpakuya_s-hd01
 cinemacollection:10610535
 yahoo_fortuna-gemma_p21136852835a
 aromacoffee:10059442
+yahoo_cinemacollection_tsf-sn-5563069-box
+kanfudo:10000511
