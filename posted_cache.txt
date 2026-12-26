@@ -2043,3 +2043,5 @@ smament-shop:10000084
 yahoo_suruga-ya_889136001001
 gosunwood:10008666
 yahoo_goldendrop_4521121701769
+ryutatsu:10001967
+yahoo_goldendrop_4521121209036
