@@ -2047,3 +2047,5 @@ ryutatsu:10001967
 yahoo_goldendrop_4521121209036
 happyboxsecond:10000869
 yahoo_goldendrop_4521121701509
+festival-plaza:10068750
+yahoo_gakkensf_a11457
