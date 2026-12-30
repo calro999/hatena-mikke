@@ -2067,3 +2067,5 @@ itemstore-oosaka:10102911
 yahoo_fashion-zone_p21003274aa88
 auc-modelbase-z:10010724
 yahoo_toysanta_g-5l31001899-007-57357
+yousay-do-pointup:10061334
+yahoo_hobi-suto_4905330037541
