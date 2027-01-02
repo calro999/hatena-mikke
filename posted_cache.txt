@@ -2077,3 +2077,5 @@ auc-modelbase-z:10012735
 yahoo_november-store_2026031503
 youplus-r:10004234
 yahoo_lyco-an-shop_yak-4905330040152
+shizuya:10001565
+yahoo_hkksg_hyt2026040511
